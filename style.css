@@ -1,0 +1,31 @@
+.hero{
+  background-image: url('asset/img/project/enha2.png');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bg-pink {
+  background-color: #dd2c61 !important; /* Bootstrap pink */
+}
+
+.bg-pink2 {
+  background-color: #ca1454 !important; /* Bootstrap pink */
+}
+
+.bg-pink3 {
+  background-color: #d3587f !important; /* ungu muda elegan */
+}
+
+
+.project {
+    background-color: #e13192;
+}
+
+.grey{
+  background-color: aliceblue;
+}
